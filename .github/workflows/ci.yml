@@ -21,7 +21,7 @@ jobs:
           - os: windows-latest
             dc: dmd-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: dlang-community/setup-dlang@v2
         with:
@@ -44,7 +44,7 @@ jobs:
     name: dfmt + dscanner
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: dlang-community/setup-dlang@v2
         with:
